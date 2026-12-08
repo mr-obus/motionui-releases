@@ -1,0 +1,72 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>MotionUI</title>
+        <item>
+            <title>2.0.18</title>
+            <pubDate>Tue, 08 Dec 2026 20:40:48 +0100</pubDate>
+            <sparkle:version>20018</sparkle:version>
+            <sparkle:shortVersionString>2.0.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>MotionUI 2.0.18</h2>
+<ul>
+  <li>Settings › License › Manage plan now opens the billing account your plan is in. Plans bought before the move to Polar open Lemon Squeezy, where you change or cancel them as before.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI-2.0.18.dmg" length="5369171" type="application/octet-stream" sparkle:edSignature="TucVUHStYaDEMmk7bG3JQBVFMNlWmUVcAwJfJ2icXx9LC1rRDymgV0YFDetnY8+LV3z6LJO3Jcen7ZLJACHRBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20018-20017.delta" sparkle:deltaFrom="20017" length="240142" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lyuFoapc5p2SFy5qyO3iAQYm5oSNUcDPioRsD97m06sqZ5tPSw5ZSzvdFYzRTLxBPw1HbUyj4+UE3WGPCq95CA=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20018-20016.delta" sparkle:deltaFrom="20016" length="1567714" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ukLwHauYYQ7Lmq5+kNogIgog7AHPxUUn3Q+2ZCWQbIkHMTC2C/eZe5ge6HeT6dEWiZYz0kKeBdpllzlFvULdBA=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20018-20015.delta" sparkle:deltaFrom="20015" length="1568606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XgcyCS1x32qm7RcPTtBAYZXH7XYaAajK9a3kRcHTpuPHRdCH88q2Epvh0gHvkFNbQpqAI7Ju9x92nYZU68LdBA=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20018-20014.delta" sparkle:deltaFrom="20014" length="1615058" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DdqRm/W3euGxsNPQhwLyw5cJDpqHvdiw9nzIvrspMXZ+lXuME/iG9kYCsvn7rsDpog3ZMeq/7HHaqaBWi7y6Dw=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20018-20013.delta" sparkle:deltaFrom="20013" length="1617194" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oySpfldtpSZ65Px8rHWHGnj9pZXhJMZmCr6uHEHfckm4GCsCUWA+r21SfEmiKaxGdozZCzmAR0CBHGgqbZatAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.0.17</title>
+            <pubDate>Tue, 08 Dec 2026 17:32:02 +0100</pubDate>
+            <sparkle:version>20017</sparkle:version>
+            <sparkle:shortVersionString>2.0.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>MotionUI 2.0.17</h2>
+<ul>
+  <li>License keys are now also checked with Polar, our new billing provider. Your license key and the computers it's active on keep working. There is nothing to do.</li>
+  <li>Settings › License › Manage plan opens your billing account. There you change or cancel your plan, update your card and download invoices.</li>
+  <li>Report problem and the contact link now write to support@motionui.net.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI-2.0.17.dmg" length="5364013" type="application/octet-stream" sparkle:edSignature="/kia9occOc5+VPZ9h29Q+1QfKjUoP3TB4rwXoP2SSSv1vDyWJl/iUQxUx34N4DmNmKBKzadftd6hLZi92BvRAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20017-20016.delta" sparkle:deltaFrom="20016" length="1546710" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="N23KTqgl3LekNB4v8RLnlTyFmDNxQBFitcXRXMztymbphyXZbATkJOp0xKai/DrOJVQs48zDC3A4xmag2ew9Cg=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20017-20015.delta" sparkle:deltaFrom="20015" length="1548078" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rJop19F5kL/OFAjXBjEE2+cZ9NSDiZg+8F9fOcgqgk1HvG1ZGfnicIhWD4bXdej5naGTSFQdwHREZ9RBwKCdBw=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20017-20014.delta" sparkle:deltaFrom="20014" length="1595730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LNGqy7QfBA5EDOcAxsrYIURrkXQdf12ImDfMVoLL1PnJkvJHyRfhgYFOSXPjTkdHYs9BOXx7IX9IzgdHjEHeBQ=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20017-20013.delta" sparkle:deltaFrom="20013" length="1594990" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="k4PeRD66qyo5NYpak/brx5udk14c9XS3KWty5G/MuYzHyfFfZ1T+K7avW4MIJmFCzN+sHboUuYG33/5w5wEqBA=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20017-20012.delta" sparkle:deltaFrom="20012" length="1601422" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4hGLC2xZL8PgTJ7+ozY4bjlxxybY7VCSqZOFc0T7fcNHSfjig+E9SqMGFt3/6nL7sZiFO3sEU3QsFO6JUZaoDw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.0.16</title>
+            <pubDate>Sat, 05 Dec 2026 00:31:34 +0100</pubDate>
+            <sparkle:version>20016</sparkle:version>
+            <sparkle:shortVersionString>2.0.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>MotionUI 2.0.16</h2>
+<ul>
+  <li>New: Inflate (Pro). Turn a flat shape, logo or text into a soft 3D object that turns in real 3D, like a balloon. Details such as eyes sit on its surface and turn with it. Panel: More &gt; 3D.</li>
+  <li>Inflate options: Puff, Round or Pillow shape, Flat or Shaded look, one object per letter, a character rig with look and blink controls, and an Inflate in animation. Select the 3D null and press Inflate again to rebuild it with new settings.</li>
+  <li>AI apps: real 3D in After Effects. Claude and Codex can switch a comp to Advanced 3D, give shapes and text real depth with rounded edges, add cameras and lights, and inflate shapes. Figma layers whose name ends in [3D] are inflated when Claude builds the scene.</li>
+  <li>AI apps: procedural grids. Arrange layers in rows, in a circle, along a path or on a sphere, and animate the whole grid with a few controls instead of keyframes on every layer.</li>
+  <li>Figma import: text with a Shift+Enter line break no longer fails with "Unterminated string constant", and emoji like 👩‍💻 keep their joiner.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI-2.0.16.dmg" length="5332641" type="application/octet-stream" sparkle:edSignature="Vv4mUar/XYR7KBM7X/7S+hj23Dty+GRSirtmWAfWpnRhXD/cMQI4XOI5cEdfJCeW14yuHiF5NLOGzdln1ovZAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20016-20015.delta" sparkle:deltaFrom="20015" length="1253046" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="EqFc6sepsQpJ5cSrtyrDBKztw4D3XfxZkrjtQyZ0AFIKT4AHqfrlOMjMV2QRsXzsYXeeVyYiEzaVQ7xM5KaGAQ=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20016-20014.delta" sparkle:deltaFrom="20014" length="1299842" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="y4UCbr4Hyo+A3RuIgKyzIPgQL5xGkdH3TTeSEskUjzVHOnhK9AqojCzZ8KkGDGLUT3v6ROQUQyTUj0RrN47KBA=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20016-20013.delta" sparkle:deltaFrom="20013" length="1302414" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="q1oXXRixzKvBwJ7jrHe6MxbBaLTq5H/BaumWYIIcbjPcWYwi62Jp/MKup4PvmtHpFgkHNLcn8H3uYdhF/l/lDQ=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20016-20012.delta" sparkle:deltaFrom="20012" length="1307638" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="q55fAxfm75fPZX0UYdI6xc4BMC/Nck9S1k4s7aZCffJgoUzlKvw27auZKCdbvY6dFqKXEJWhQCpfulw04IbNBQ=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20016-20011.delta" sparkle:deltaFrom="20011" length="1768406" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rUnW9FIag0QRWDoXrToLlHBqrai8Z4rRc70ArYzTeqcM4f/q3c81wn7UM/QFfs53gR9lBsonv1iEDlJYWo2+Bw=="/>
+            </sparkle:deltas>
+        </item>
+    </channel>
+</rss>
