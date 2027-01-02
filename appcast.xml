@@ -1,0 +1,80 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>MotionUI</title>
+        <item>
+            <title>2.0.22</title>
+            <pubDate>Sat, 02 Jan 2027 11:18:53 +0100</pubDate>
+            <sparkle:version>20022</sparkle:version>
+            <sparkle:shortVersionString>2.0.22</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>MotionUI 2.0.22</h2>
+<ul>
+  <li>New for AI apps: work with your existing After Effects projects. Claude or Codex imports an .aep, .aepx or .aet file into its own folder in the open project, lists missing footage, fonts and effects, and then works with those comps. The original file stays as it is.</li>
+  <li>New for AI apps: change the format of a finished comp, for example from 16:9 to 9:16. Keyframes, motion paths, Proximity and Pins&amp;Grid rigs move along, and the AI names backgrounds that no longer fill the frame.</li>
+  <li>AI apps: renaming a layer now also updates the expressions and Pins&amp;Grid rigs that point to it.</li>
+  <li>Pins&amp;Grid: updating the pins after a shape has changed keeps your animation, your style and every rig on the layer. Creating a rig no longer removes small details from a shape layer.</li>
+  <li>AI apps in Figma: Claude and Codex use MotionUI first when you ask for work in a Figma file, without a Figma login. With several files open, a change only goes to the file you name.</li>
+  <li>AI apps: without a license key, the AI now says where to get Pro and where the key goes. A license file that cannot be read for a moment no longer counts as missing Pro.</li>
+  <li>Learn: a new guide shows how to set up your own OpenAI key for better transcripts in Premiere.</li>
+  <li>After Effects panel 1.8.0 and MotionUI for Premiere 2.0.7 with these changes.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI-2.0.22.dmg" length="5596545" type="application/octet-stream" sparkle:edSignature="9RDsm/w5UTxTWMkpUHLnOMBaDpCJ6Nm2xVxh1M09spV7/7R1p4Y+Z1D6VqllLy8xWzuXTKErJlMzDPDKsB6GCw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20022-20021.delta" sparkle:deltaFrom="20021" length="1821226" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KMNXSp6sHfR7DPzlH6jMJHnpQ8uBFOFsUoNLpZyNzE+rVl4meORy8Oj20yqhLepoO+afU11mxYs+4yNflTkFCw=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20022-20020.delta" sparkle:deltaFrom="20020" length="1834802" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6W9ePYYnv5Z/vwlxBBourmqt9YeFm93hfavTCnhPnV7cB7nPggGo67ryRAzaKVd05NQiqcb2PQriKurxAu3vBQ=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20022-20019.delta" sparkle:deltaFrom="20019" length="1888154" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ILlpWjkLhiNQnIjbvpnRN0g6dHpe11SAm9oUPF8PtghyDeB4z2J7efDFDyzKAbd6+470LXGyBAhVc2pXr1qXCA=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20022-20018.delta" sparkle:deltaFrom="20018" length="1894602" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6iiveJpxnT0httH+Nb2Yxwd1s1jPaNp9duMAd3XPhvzvaUldWUc6mCOrWhqQMdcYtG7MYebd4KeVbK4jaldJAg=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20022-20017.delta" sparkle:deltaFrom="20017" length="1906370" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="S9NLbLwx02uAvHgAlY/Ny5llJGc6BeFtuzwTLY5YlbsN+/ZjqkZ65VMKKXI+ZTvYlJpsVCdPW2fQyUjlVsaMDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.0.21</title>
+            <pubDate>Wed, 30 Dec 2026 14:01:22 +0100</pubDate>
+            <sparkle:version>20021</sparkle:version>
+            <sparkle:shortVersionString>2.0.21</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>MotionUI 2.0.21</h2>
+<ul>
+  <li>MotionUI for Premiere 2.0.6: transcripts with your own OpenAI key now use OpenAI's new speech model, gpt-transcribe. OpenAI switches off the model used so far on February 26, 2027. Please update before then, because older versions can no longer transcribe with your key after that date.</li>
+  <li>Captions: with an OpenAI key, misheard words in captions are now corrected automatically, and Claude or Codex sees every change. The transcript used for cutting keeps the words as they were heard.</li>
+  <li>Long sequences: the 34-minute limit for transcripts with an OpenAI key is gone.</li>
+  <li>Filler words such as um and uh no longer appear in transcripts made with an OpenAI key. OpenAI now bills about 0.01 USD per minute of sound to your account, up from about 0.006 USD.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI-2.0.21.dmg" length="5500420" type="application/octet-stream" sparkle:edSignature="Vdov8ZAojBUDxDTuUAZ38+CDykLM0SO4yYKCSer4CPSTpAnj0YMGqRsKPZG2h7jY5zYJta9KRHoXpSsoXce7Dg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20021-20020.delta" sparkle:deltaFrom="20020" length="93322" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1Z6oNCoR+C1SYCQXFliihmrYvTmrI05xXs3uf69NlsUIE0GuVc06ns7h3REzxKJQeKsDC8E4VxJz4fcaaI7mBA=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20021-20019.delta" sparkle:deltaFrom="20019" length="1694378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KbigQVNAlOuInYJMlVaaCT0J4feXYtQf6SGPOB8EtNZR5Kgt15bo6Fdz7Spk1I1w4PyfHnOZVWlF6Kh1gLtQDA=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20021-20018.delta" sparkle:deltaFrom="20018" length="1715242" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8jc3rQAKT9c0p2quqsppPzYd/r7re6Y9/XdrptTsIs0b3d4r9xzeKR1EKaHvWydJBuHkTINF14mqPHKsTBR9Cw=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20021-20017.delta" sparkle:deltaFrom="20017" length="1732318" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TAu9zmoy8h2A40YnWLtPQKSfoVOuGkn02ujIJKCuvebyEVLKkN+Fxp8EtjcfRqs+gr5nSOzbbvQadvEeKXIzBg=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20021-20016.delta" sparkle:deltaFrom="20016" length="1788058" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OqJ1m4lq9twwzQRqAvBhoFAJ8G17qeHKQB7lLXUQ/SdRYoyf2d5xf/wDiDC9nT2HiQEdcDRYgUQ4X4BMvHLWBg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.0.20</title>
+            <pubDate>Tue, 15 Dec 2026 16:27:31 +0100</pubDate>
+            <sparkle:version>20020</sparkle:version>
+            <sparkle:shortVersionString>2.0.20</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>MotionUI 2.0.20</h2>
+<ul>
+  <li>AI apps: when Claude or Codex cannot use MotionUI Pro, they now say why and what to do: no key yet, a plan that has ended, a license that has not been confirmed recently, a license last checked by an older MotionUI, or a computer that is not activated. They no longer suggest downloading MotionUI again.</li>
+  <li>After an update from a version before 2.0.17, MotionUI checks your license right away, so a plan billed through Polar unlocks within seconds instead of the next day.</li>
+  <li>Windows: the MotionUI app now confirms your license on its own. Before, only the After Effects panel did, so MotionUI for Premiere could lock 14 days after activation when After Effects stayed closed.</li>
+  <li>More careful license checks: a check that runs while you sign out or enter another key no longer undoes that, a computer removed from your plan stays signed out until you activate it again, and a failed check waits before it tries again.</li>
+  <li>After Effects panel 1.7.1 and MotionUI for Premiere 2.0.5 with these changes.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI-2.0.20.dmg" length="5496358" type="application/octet-stream" sparkle:edSignature="adAyjtxeiNFofh3PEFRH8VbRcIz83pkZplJobihUcHcOwe1IEWEgXizxP06LE9WwD1L2mmzhCFZgU7WwU5pKAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20020-20019.delta" sparkle:deltaFrom="20019" length="1683946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="EpQwplXhXmvP5wB3FHzN8AWh5zYt/PXFkLpNp/7YOTe1z3A06W1x1RvIigj0N3ohjopZNO9iFlr8mJYEn1UyAQ=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20020-20018.delta" sparkle:deltaFrom="20018" length="1705038" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8QV5fibGU0e2WPRCYjNTVLW/mNDOwUGYWQoSf1iBRIyTDRP8aNfrwNeckIGLLhW1Pg8xwpktvjdv+M+dci0qBg=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20020-20017.delta" sparkle:deltaFrom="20017" length="1725466" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v04a7ss/GisnwCWqv3NS+Fv6JvjdFbeagnjIr6aCMk3Ms55ygpnemcfCl1mFjTkou0fKacAGLg1Hj6U2KQIVCA=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20020-20016.delta" sparkle:deltaFrom="20016" length="1776122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aXM+SfTcNaKAnpmBR5E/f4HrmzfP224VsLF1ukUm58CZT6ssj6kEsGxMk04JMMK7DSrCxnjKL8VDdah986KCAQ=="/>
+                <enclosure url="https://github.com/mr-obus/motionui-releases/releases/download/downloads/MotionUI20020-20015.delta" sparkle:deltaFrom="20015" length="1774982" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="U+mF6P4QtVKcNcRkS9rFz2CxiBPkP8lQCTDPciY/DPKFjojRg6+rchW8+3w1J0zU8o6Imc4IbBJum/O5wgO0BQ=="/>
+            </sparkle:deltas>
+        </item>
+    </channel>
+</rss>
